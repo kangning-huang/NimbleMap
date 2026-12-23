@@ -8,6 +8,18 @@ Found a bug or want something? [Open an issue](https://github.com/kangning-huang
 
 ## [Unreleased]
 
+## [0.7.6] - 2026-12-23 (preview)
+
+For Macs with Apple silicon running macOS 13 or later. Free.
+[Download](https://github.com/kangning-huang/NimbleMap/releases/latest/download/NimbleMap-macos-arm64.dmg)
+· If you have 0.7.2 or later, choose **Update Now** in the app (or NimbleMap › Check for Updates…).
+
+- **Faster place search, filters, and field profiling.** Large tables and place lookups respond much faster.
+- **Grouped legend and GeoTIFF fixes.** Grouped legend colors now match the field they label, and GeoTIFFs whose projection is only an Esri PE string open cleanly.
+- **Don't Save on quit.** Choosing Don't Save when quitting an unsaved map now quits without writing a file.
+- **Sign-in improvements.** Native Sign in with Apple and smoother in-app sign-in.
+- 加快地点搜索、筛选与字段分析速度；修复分组图例颜色与 Esri PE GeoTIFF 打开；退出未保存地图时选择“不保存”可直接退出；改进原生 Apple 登录与应用内登录体验。
+
 ## [0.7.5] - 2026-10-28 (preview)
 
 For Macs with Apple silicon running macOS 13 or later. Free.
